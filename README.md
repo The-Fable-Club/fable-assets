@@ -13,6 +13,7 @@ blindbuild/
     kit/            K01–K24: hand-drawn Christmas pieces (SVG, some with CSS animation)
     site/           the art the Blind Build site uses: candle, snowman, stocking, sleigh, village
     scenes/         spin-sequence.html: the sleigh spin animation as a standalone page
+    sounds/         sleigh-bells.mp3 (CC0, credits alongside)
 ```
 
 ## Blind Build Christmas kit
